@@ -19,5 +19,6 @@ export const autoPhotoAlt = {
   "faire-une-vae-en-voyageant-le-combo-liberte-reconnaissance": "Sur le thème : Faire une VAE en voyageant : le combo liberté + reconnaissance",
   "vae-et-superstition-ca-peut-marcher": "Sur le thème : VAE et superstition : ça peut marcher",
   "faire-une-vae-quand-on-a-la-phobie-de-l-ecran": "Sur le thème : Faire une VAE quand on a la phobie de l’écran",
-  "livret-1-vs-livret-2-quelle-difference-dans-une-vae": "Sur le thème : Livret 1 vs Livret 2 : quelle différence dans une VAE"
+  "livret-1-vs-livret-2-quelle-difference-dans-une-vae": "Sur le thème : Livret 1 vs Livret 2 : quelle différence dans une VAE",
+  "faut-il-etre-bon-en-redaction-pour-reussir-sa-vae": "Sur le thème : Faut-il être bon en rédaction pour réussir sa VAE"
 };

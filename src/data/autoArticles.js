@@ -2009,5 +2009,97 @@ export const autoArticles = [
         "text": "Le livret 1 ouvre la porte, le livret 2 permet de convaincre le jury. Les deux sont liés : un bon dossier de faisabilité facilite la rédaction du dossier de validation. Prenez le temps de soigner chaque étape, sans sous-estimer la première."
       }
     ]
+  },
+  {
+    "slug": "faut-il-etre-bon-en-redaction-pour-reussir-sa-vae",
+    "title": "Faut-il être bon en rédaction pour réussir sa VAE ?",
+    "categories": [
+      "Etapes VAE"
+    ],
+    "excerpt": "La crainte la plus fréquente avant une validation des acquis de l’expérience (VAE) tient en une phrase : « Je ne sais pas écrire ». Le dossier à rédiger impressionne, surtout quand on n’a pas écrit depuis longtemps. Pourtant, le jury n’évalue pas votre talent littéraire. Voici ce qui compte vraiment et comment y arriver.",
+    "summary": "La crainte la plus fréquente avant une validation des acquis de l’expérience (VAE) tient en une phrase : « Je ne sais pas écrire ». Le dossier à rédiger impressionne, surtout quand on n’a pas écrit depuis longtemps. Pourtant, le jury n’évalue pas votre talent littéraire. Voici ce qui compte vraiment et comment y arriver.",
+    "updatedAt": "2026-12-01",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 40,
+      "docId": "1S8Qs9TrNHlF2VT3fGNvyDTsKU2ZNOzfm",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "La crainte la plus fréquente avant une validation des acquis de l’expérience (VAE) tient en une phrase : « Je ne sais pas écrire ». Le dossier à rédiger impressionne, surtout quand on n’a pas écrit depuis longtemps. Pourtant, le jury n’évalue pas votre talent littéraire. Voici ce qui compte vraiment et comment y arriver."
+      },
+      {
+        "type": "h2",
+        "text": "Ce que le jury évalue"
+      },
+      {
+        "type": "p",
+        "text": "Le jury cherche à vérifier que vous maîtrisez les compétences de la certification visée. Selon France Travail, il est composé de professionnels et d’enseignants et s’appuie sur votre dossier puis sur un entretien. Le dossier est donc un support de preuve : il doit être clair, précis et honnête. Un style soigné aide, mais ce sont le contenu et la cohérence qui font la différence."
+      },
+      {
+        "type": "h2",
+        "text": "Le dossier n’est pas tout"
+      },
+      {
+        "type": "p",
+        "text": "Le passage à l’oral permet de compléter, d’expliquer et de nuancer. Un candidat qui écrit simplement mais qui parle avec précision de son travail peut convaincre. L’entretien dure généralement entre 20 et 40 minutes, d’après France Travail, et vise à échanger sur votre pratique."
+      },
+      {
+        "type": "h2",
+        "text": "Les qualités attendues à l’écrit"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "La clarté : des phrases courtes, un vocabulaire simple, des termes du métier utilisés à bon escient.",
+          "La précision : décrire ce que vous avez fait, avec quels outils, dans quel contexte, avec quels résultats.",
+          "L’organisation : un plan simple, qui suit les activités du référentiel de la certification.",
+          "L’honnêteté : parler à la première personne, sans exagérer votre rôle."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Des astuces pour écrire sans souffrir"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Racontez d’abord à l’oral ou enregistrez-vous, puis transcrivez.",
+          "Partez de situations réelles : un chantier, un client, un patient, un projet.",
+          "Utilisez un schéma fixe : contexte, mission, actions, résultat.",
+          "Écrivez un premier jet sans vous relire, puis corrigez.",
+          "Faites relire par une personne de confiance pour traquer les fautes et les passages flous."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "L’aide de l’accompagnateur"
+      },
+      {
+        "type": "p",
+        "text": "L’accompagnement est facultatif, mais il aide justement à structurer le dossier et à reformuler ses idées. Il peut vous proposer des exemples, des grilles et une relecture. Si l’écriture est un obstacle important, dites-le dès le départ pour qu’il adapte son aide."
+      },
+      {
+        "type": "h2",
+        "text": "Et si les difficultés sont plus profondes ?"
+      },
+      {
+        "type": "p",
+        "text": "Des difficultés persistantes avec l’écrit, comme une dyslexie ou une situation d’illettrisme, peuvent être signalées au certificateur. Des aménagements sont parfois possibles. Des associations et des formations de remise à niveau existent aussi, via votre conseiller en évolution professionnelle."
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Il n’est pas nécessaire d’être un excellent rédacteur pour réussir une VAE. Il faut être capable de décrire clairement ce que vous savez faire et d’en parler avec précision. Avec une méthode simple et un bon accompagnement, l’écrit devient un outil et non un obstacle."
+      }
+    ]
   }
 ];

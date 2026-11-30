@@ -97,6 +97,14 @@ export const generatedImages = {
     "hash": "1ke15i6",
     "generatedAt": "2026-11-20"
   },
+  "faut-il-etre-bon-en-redaction-pour-reussir-sa-vae": {
+    "file": "/images/articles/faut-il-etre-bon-en-redaction-pour-reussir-sa-vae.svg",
+    "motif": "steps",
+    "secondary": "jury",
+    "theme": "lagon",
+    "hash": "12yddfp",
+    "generatedAt": "2026-11-30"
+  },
   "faut-il-se-faire-accompagner-pour-sa-vae": {
     "file": "/images/articles/faut-il-se-faire-accompagner-pour-sa-vae.svg",
     "motif": "advisor",

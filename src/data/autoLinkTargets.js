@@ -54,5 +54,8 @@ export const autoLinkTargets = {
   ],
   "livret-1-vs-livret-2-quelle-difference-dans-une-vae": [
     "Livret 1 vs Livret 2 : quelle différence dans une VAE"
+  ],
+  "faut-il-etre-bon-en-redaction-pour-reussir-sa-vae": [
+    "Faut-il être bon en rédaction pour réussir sa VAE"
   ]
 };
