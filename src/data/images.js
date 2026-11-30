@@ -201,6 +201,14 @@ export const generatedImages = {
     "hash": "2ju5sr",
     "generatedAt": "2026-10-21"
   },
+  "livret-1-vs-livret-2-quelle-difference-dans-une-vae": {
+    "file": "/images/articles/livret-1-vs-livret-2-quelle-difference-dans-une-vae.svg",
+    "motif": "steps",
+    "secondary": "diploma",
+    "theme": "lagon",
+    "hash": "1irffr8",
+    "generatedAt": "2026-11-30"
+  },
   "obtenir-le-diplome-d-etat-d-auxiliaire-de-puericulture-par-la-vae-qui-peut-en-faire-la-demande": {
     "file": "/images/articles/obtenir-le-diplome-d-etat-d-auxiliaire-de-puericulture-par-la-vae-qui-peut-en-faire-la-demande.svg",
     "motif": "child",

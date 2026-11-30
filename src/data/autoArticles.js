@@ -1922,5 +1922,92 @@ export const autoArticles = [
         "text": "La VAE valorise ce que vous savez faire, pas ce que vous savez cliquer. En vous faisant aider pour les démarches en ligne, en travaillant sur papier quand c’est plus confortable et en vous entraînant à l’entretien, vous pouvez mener votre parcours sans que l’écran devienne un obstacle."
       }
     ]
+  },
+  {
+    "slug": "livret-1-vs-livret-2-quelle-difference-dans-une-vae",
+    "title": "Livret 1 vs Livret 2 : quelle différence dans une VAE ?",
+    "categories": [
+      "Etapes VAE"
+    ],
+    "excerpt": "Si vous préparez une validation des acquis de l’expérience (VAE), vous avez sans doute entendu parler du livret 1 et du livret 2. Ces termes, très répandus, désignent les deux grands dossiers du parcours. Les textes actuels utilisent d’autres mots, mais la logique reste la même. Voici comment s’y retrouver.",
+    "summary": "Si vous préparez une validation des acquis de l’expérience (VAE), vous avez sans doute entendu parler du livret 1 et du livret 2. Ces termes, très répandus, désignent les deux grands dossiers du parcours. Les textes actuels utilisent d’autres mots, mais la logique reste la même. Voici comment s’y retrouver.",
+    "updatedAt": "2026-11-30",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 39,
+      "docId": "1QYn9Q8zJjFQleyf8rXsgRh9FHoVUUIYm",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Si vous préparez une validation des acquis de l’expérience (VAE), vous avez sans doute entendu parler du livret 1 et du livret 2. Ces termes, très répandus, désignent les deux grands dossiers du parcours. Les textes actuels utilisent d’autres mots, mais la logique reste la même. Voici comment s’y retrouver."
+      },
+      {
+        "type": "h2",
+        "text": "Un vocabulaire qui a évolué"
+      },
+      {
+        "type": "p",
+        "text": "Le livret 1 correspond au dossier de faisabilité, aussi appelé dossier de recevabilité. Le livret 2 correspond au dossier de validation. Selon France Travail, le dossier de recevabilité est obligatoire et le dossier de validation vient ensuite. Le vocabulaire varie selon les certificateurs, certains continuant à parler de livrets."
+      },
+      {
+        "type": "h2",
+        "text": "Le livret 1 : la porte d’entrée"
+      },
+      {
+        "type": "p",
+        "text": "Le dossier de faisabilité sert à vérifier que votre demande peut être instruite. Vous y décrivez votre parcours et vous le reliez à la certification visée, et vous joignez des justificatifs. Le certificateur rend un avis de recevabilité ou d’irrecevabilité. Selon France VAE, le délai légal de réponse est de deux mois."
+      },
+      {
+        "type": "p",
+        "text": "Un arrêté publié au Journal officiel le 9 juillet 2025 a normalisé ce dossier avec deux modèles, selon que le candidat est accompagné ou non, d’après Via Compétences."
+      },
+      {
+        "type": "h2",
+        "text": "Le livret 2 : le cœur de la démonstration"
+      },
+      {
+        "type": "p",
+        "text": "Une fois la recevabilité acquise, vous rédigez le dossier de validation. C’est là que vous décrivez, de façon détaillée, vos activités, vos méthodes et les situations concrètes qui prouvent vos compétences. Il est ensuite présenté au jury. L’entretien doit avoir lieu dans les trois mois suivant l’envoi du dossier de validation, et le jury communique sa décision dans les quinze jours après la délibération, selon Service-Public.gouv.fr."
+      },
+      {
+        "type": "h2",
+        "text": "Comparaison en un coup d’œil"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Objet : le livret 1 vérifie que la démarche est possible ; le livret 2 démontre que vous maîtrisez les compétences.",
+          "Contenu : le livret 1 présente le parcours et les justificatifs ; le livret 2 développe les situations de travail.",
+          "Décision : le livret 1 aboutit à un avis de recevabilité ; le livret 2 conduit à l’entretien avec le jury et à une décision de validation totale, partielle ou de refus.",
+          "Longueur : le livret 1 est généralement court ; le livret 2 est beaucoup plus long."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Comment les préparer"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Pour le livret 1, repérez dans la fiche de la certification les activités visées et reliez-les à votre parcours.",
+          "Rassemblez vos justificatifs dès le début, ils servent pour les deux dossiers.",
+          "Pour le livret 2, choisissez des situations de travail précises, décrivez ce que vous avez fait, comment et avec quels résultats.",
+          "Faites relire vos textes par votre accompagnateur ou par une personne de confiance."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Le livret 1 ouvre la porte, le livret 2 permet de convaincre le jury. Les deux sont liés : un bon dossier de faisabilité facilite la rédaction du dossier de validation. Prenez le temps de soigner chaque étape, sans sous-estimer la première."
+      }
+    ]
   }
 ];

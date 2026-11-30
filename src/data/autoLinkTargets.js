@@ -51,5 +51,8 @@ export const autoLinkTargets = {
   ],
   "faire-une-vae-quand-on-a-la-phobie-de-l-ecran": [
     "Faire une VAE quand on a la phobie de l’écran"
+  ],
+  "livret-1-vs-livret-2-quelle-difference-dans-une-vae": [
+    "Livret 1 vs Livret 2 : quelle différence dans une VAE"
   ]
 };
