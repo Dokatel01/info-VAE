@@ -312,5 +312,13 @@ export const generatedImages = {
     "theme": "soleil",
     "hash": "z1bmva",
     "generatedAt": "2026-11-02"
+  },
+  "vae-partielle-que-faire-apres-une-validation-incomplete": {
+    "file": "/images/articles/vae-partielle-que-faire-apres-une-validation-incomplete.svg",
+    "motif": "diploma",
+    "secondary": "jury",
+    "theme": "lagon",
+    "hash": "oajtf7",
+    "generatedAt": "2026-12-02"
   }
 };

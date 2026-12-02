@@ -57,5 +57,8 @@ export const autoLinkTargets = {
   ],
   "faut-il-etre-bon-en-redaction-pour-reussir-sa-vae": [
     "Faut-il être bon en rédaction pour réussir sa VAE"
+  ],
+  "vae-partielle-que-faire-apres-une-validation-incomplete": [
+    "VAE partielle : que faire après une validation incomplète"
   ]
 };

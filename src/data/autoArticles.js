@@ -2101,5 +2101,91 @@ export const autoArticles = [
         "text": "Il n’est pas nécessaire d’être un excellent rédacteur pour réussir une VAE. Il faut être capable de décrire clairement ce que vous savez faire et d’en parler avec précision. Avec une méthode simple et un bon accompagnement, l’écrit devient un outil et non un obstacle."
       }
     ]
+  },
+  {
+    "slug": "vae-partielle-que-faire-apres-une-validation-incomplete",
+    "title": "VAE partielle : que faire après une validation incomplète ?",
+    "categories": [
+      "Etapes VAE"
+    ],
+    "excerpt": "À l’issue de l’entretien, le jury peut prononcer une validation totale, une validation partielle ou un refus. La validation partielle n’est pas un échec : elle indique que certaines compétences sont reconnues et d’autres restent à acquérir. Voici comment réagir et avancer vers le diplôme complet.",
+    "summary": "À l’issue de l’entretien, le jury peut prononcer une validation totale, une validation partielle ou un refus. La validation partielle n’est pas un échec : elle indique que certaines compétences sont reconnues et d’autres restent à acquérir. Voici comment réagir et avancer vers le diplôme complet.",
+    "updatedAt": "2026-12-02",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 41,
+      "docId": "1rnw29NnSkZ0trJn3e9b-3kCkX_PrZ3cc",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "À l’issue de l’entretien, le jury peut prononcer une validation totale, une validation partielle ou un refus. La validation partielle n’est pas un échec : elle indique que certaines compétences sont reconnues et d’autres restent à acquérir. Voici comment réagir et avancer vers le diplôme complet."
+      },
+      {
+        "type": "h2",
+        "text": "Ce que signifie une validation partielle"
+      },
+      {
+        "type": "p",
+        "text": "Selon Service-Public.gouv.fr, lorsque la validation est partielle, le jury précise les compétences qui n’ont pas été reconnues. Les blocs de compétences validés sont acquis. Les titres professionnels et de nombreux diplômes sont organisés en blocs de compétences, ce qui permet de valider la certification par étapes."
+      },
+      {
+        "type": "h2",
+        "text": "Les délais à connaître"
+      },
+      {
+        "type": "p",
+        "text": "Le jury communique sa décision dans les quinze jours suivant la délibération. Pour les certifications relevant du Répertoire national des certifications professionnelles, la règle générale est que les blocs validés sont conservés. Vérifiez auprès du certificateur la durée pendant laquelle vous pouvez compléter votre parcours, car elle peut varier selon la certification."
+      },
+      {
+        "type": "h2",
+        "text": "Les options pour compléter"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Acquérir l’expérience manquante : si votre emploi ne vous permet pas de pratiquer certaines compétences, cherchez une mission ou un poste qui les mobilise.",
+          "Suivre une formation courte : le jury peut préconiser des compléments, par exemple une formation ou un stage ciblé.",
+          "Passer un nouvel examen : selon les cas, le jury propose une épreuve complémentaire.",
+          "Déposer une nouvelle demande : dans la limite d’une demande par certification et par année civile."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Comprendre les motifs du jury"
+      },
+      {
+        "type": "p",
+        "text": "Demandez le compte rendu écrit ou un échange avec le certificateur pour comprendre précisément les points manquants. Votre accompagnateur peut vous aider à analyser le retour du jury et à construire un plan d’action réaliste."
+      },
+      {
+        "type": "h2",
+        "text": "Le financement du complément"
+      },
+      {
+        "type": "p",
+        "text": "La formation de complément peut être financée par le compte personnel de formation, l’employeur ou un autre dispositif, selon votre situation. Votre accompagnateur, votre opérateur de compétences ou votre conseiller en évolution professionnelle peuvent vous renseigner."
+      },
+      {
+        "type": "h2",
+        "text": "Garder le moral"
+      },
+      {
+        "type": "p",
+        "text": "Une validation partielle vous rapproche de l’objectif : vous avez déjà démontré une partie de vos compétences. Prenez quelques jours de recul, puis concentrez-vous sur la suite plutôt que sur ce qui a manqué."
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Une validation partielle est une étape, pas une fin. En comprenant les attentes du jury, en comblant les écarts avec de l’expérience ou une formation et en vous faisant aider, vous pouvez obtenir la certification complète."
+      }
+    ]
   }
 ];
