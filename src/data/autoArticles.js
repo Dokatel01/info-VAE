@@ -2187,5 +2187,97 @@ export const autoArticles = [
         "text": "Une validation partielle est une étape, pas une fin. En comprenant les attentes du jury, en comblant les écarts avec de l’expérience ou une formation et en vous faisant aider, vous pouvez obtenir la certification complète."
       }
     ]
+  },
+  {
+    "slug": "refaire-une-vae-apres-un-refus-de-validation-echec-ou-rebond",
+    "title": "Refaire une VAE après un refus de validation : échec ou rebond",
+    "categories": [
+      "Etapes VAE"
+    ],
+    "excerpt": "Recevoir une décision de refus à l’issue d’une validation des acquis de l’expérience (VAE) est une déception. Pourtant, ce n’est ni la fin du projet ni le signe que votre expérience n’a pas de valeur. Il est possible de recommencer, à condition de comprendre les raisons du refus et de s’y préparer autrement.",
+    "summary": "Recevoir une décision de refus à l’issue d’une validation des acquis de l’expérience (VAE) est une déception. Pourtant, ce n’est ni la fin du projet ni le signe que votre expérience n’a pas de valeur. Il est possible de recommencer, à condition de comprendre les raisons du refus et de s’y préparer autrement.",
+    "updatedAt": "2026-12-03",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 42,
+      "docId": "1uPkZF40PYgIfajvdvALNlkT6HSkCdnW9",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Recevoir une décision de refus à l’issue d’une validation des acquis de l’expérience (VAE) est une déception. Pourtant, ce n’est ni la fin du projet ni le signe que votre expérience n’a pas de valeur. Il est possible de recommencer, à condition de comprendre les raisons du refus et de s’y préparer autrement."
+      },
+      {
+        "type": "h2",
+        "text": "Ce que dit la réglementation"
+      },
+      {
+        "type": "p",
+        "text": "Selon Service-Public.gouv.fr, une personne ne peut déposer qu’une seule demande de VAE par certification complète et par année civile. Elle peut présenter jusqu’à trois demandes pour des certifications différentes au cours de la même année. Après un refus, vous pouvez donc déposer une nouvelle demande pour la même certification, mais pas dans la même année civile."
+      },
+      {
+        "type": "h2",
+        "text": "Comprendre le refus"
+      },
+      {
+        "type": "p",
+        "text": "Avant de recommencer, il faut analyser ce qui n’a pas fonctionné. Demandez au certificateur les motifs de la décision. Les causes sont variées :"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "une expérience insuffisante ou trop éloignée du référentiel ;",
+          "un dossier trop descriptif, qui ne montre pas ce que vous avez fait personnellement ;",
+          "une préparation insuffisante à l’entretien ;",
+          "un choix de certification inadapté."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Votre accompagnateur peut vous aider à relire le retour du jury et à identifier les points à corriger."
+      },
+      {
+        "type": "h2",
+        "text": "Les pistes pour rebondir"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Changer de certification : parfois, le diplôme visé était trop élevé ou trop éloigné de votre expérience. Un titre proche, correspondant mieux à vos activités, peut être plus adapté.",
+          "Renforcer l’expérience : acquérir de nouvelles missions ou compétences avant de redéposer.",
+          "Retravailler le dossier : reprendre vos situations de travail, les détailler, préciser votre rôle et les résultats.",
+          "Se préparer à l’oral : entretiens blancs, questions types, reformulation.",
+          "Choisir un accompagnement plus adapté, si le premier n’a pas suffi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "La question du financement"
+      },
+      {
+        "type": "p",
+        "text": "Les financements mobilisés pour une première tentative ne couvrent pas forcément la deuxième. Informez-vous auprès de votre organisme de financement, de votre employeur ou de votre conseiller en évolution professionnelle sur les possibilités de reprise."
+      },
+      {
+        "type": "h2",
+        "text": "Un rebond plutôt qu’un échec"
+      },
+      {
+        "type": "p",
+        "text": "Aucune statistique officielle consultée ne chiffre la réussite à la deuxième tentative, mais le refus donne des informations précieuses pour progresser."
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Un refus de validation n’est pas définitif. En attendant l’année civile suivante pour redéposer, vous avez le temps d’analyser la décision, de consolider votre dossier et de mieux vous préparer. Utilisez ce délai comme une étape de progression."
+      }
+    ]
   }
 ];

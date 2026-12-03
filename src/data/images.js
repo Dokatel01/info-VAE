@@ -265,6 +265,14 @@ export const generatedImages = {
     "hash": "1kfl5wf",
     "generatedAt": "2026-10-21"
   },
+  "refaire-une-vae-apres-un-refus-de-validation-echec-ou-rebond": {
+    "file": "/images/articles/refaire-une-vae-apres-un-refus-de-validation-echec-ou-rebond.svg",
+    "motif": "diploma",
+    "secondary": "steps",
+    "theme": "lagon",
+    "hash": "1t0r4wh",
+    "generatedAt": "2026-12-03"
+  },
   "top-10-des-erreurs-a-eviter-lors-de-sa-vae": {
     "file": "/images/articles/top-10-des-erreurs-a-eviter-lors-de-sa-vae.svg",
     "motif": "diploma",

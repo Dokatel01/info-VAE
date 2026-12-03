@@ -60,5 +60,8 @@ export const autoLinkTargets = {
   ],
   "vae-partielle-que-faire-apres-une-validation-incomplete": [
     "VAE partielle : que faire après une validation incomplète"
+  ],
+  "refaire-une-vae-apres-un-refus-de-validation-echec-ou-rebond": [
+    "Refaire une VAE après un refus de validation : échec ou rebond"
   ]
 };
