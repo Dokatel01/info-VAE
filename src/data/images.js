@@ -233,6 +233,14 @@ export const generatedImages = {
     "hash": "nux5k1",
     "generatedAt": "2026-10-19"
   },
+  "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion": {
+    "file": "/images/articles/peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion.svg",
+    "motif": "people",
+    "secondary": "card",
+    "theme": "ocean",
+    "hash": "eklc9g",
+    "generatedAt": "2026-12-04"
+  },
   "peut-on-faire-une-vae-en-etant-auto-entrepreneur-ou-independant": {
     "file": "/images/articles/peut-on-faire-une-vae-en-etant-auto-entrepreneur-ou-independant.svg",
     "motif": "people",

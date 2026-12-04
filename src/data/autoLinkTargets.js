@@ -63,5 +63,8 @@ export const autoLinkTargets = {
   ],
   "refaire-une-vae-apres-un-refus-de-validation-echec-ou-rebond": [
     "Refaire une VAE après un refus de validation : échec ou rebond"
+  ],
+  "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion": [
+    "Peut-on faire une VAE en étant au chômage ou en reconversion"
   ]
 };

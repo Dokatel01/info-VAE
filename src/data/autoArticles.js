@@ -2279,5 +2279,94 @@ export const autoArticles = [
         "text": "Un refus de validation n’est pas définitif. En attendant l’année civile suivante pour redéposer, vous avez le temps d’analyser la décision, de consolider votre dossier et de mieux vous préparer. Utilisez ce délai comme une étape de progression."
       }
     ]
+  },
+  {
+    "slug": "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion",
+    "title": "Peut-on faire une VAE en étant au chômage ou en reconversion ?",
+    "categories": [
+      "Pour qui",
+      "Financement"
+    ],
+    "excerpt": "Oui. La validation des acquis de l’expérience (VAE) est ouverte aux demandeurs d’emploi comme aux personnes en reconversion. C’est même une voie fréquemment utilisée pour changer de métier ou retrouver un emploi en faisant reconnaître des compétences déjà acquises. Voici les conditions et les aides disponibles.",
+    "summary": "Oui. La validation des acquis de l’expérience (VAE) est ouverte aux demandeurs d’emploi comme aux personnes en reconversion. C’est même une voie fréquemment utilisée pour changer de métier ou retrouver un emploi en faisant reconnaître des compétences déjà acquises. Voici les conditions et les aides disponibles.",
+    "updatedAt": "2026-12-04",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 43,
+      "docId": "18kS7L8zMLjXAfVqJ7M8yI-fMN6apL6ZP",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Oui. La validation des acquis de l’expérience (VAE) est ouverte aux demandeurs d’emploi comme aux personnes en reconversion. C’est même une voie fréquemment utilisée pour changer de métier ou retrouver un emploi en faisant reconnaître des compétences déjà acquises. Voici les conditions et les aides disponibles."
+      },
+      {
+        "type": "h2",
+        "text": "Un droit ouvert à toute personne"
+      },
+      {
+        "type": "p",
+        "text": "Selon Service-Public.gouv.fr, la VAE est accessible à toute personne, quels que soient son âge, sa nationalité, son statut et son niveau de formation, si elle a acquis une expérience en lien direct avec la certification visée. Cette expérience peut être professionnelle ou non : salariée, indépendante, bénévole, syndicale. Depuis la loi du 21 décembre 2022, aucune durée minimale d’expérience n’est demandée."
+      },
+      {
+        "type": "p",
+        "text": "Être au chômage n’empêche donc pas de déposer une demande. L’expérience prise en compte peut remonter à plusieurs années."
+      },
+      {
+        "type": "h2",
+        "text": "Comment financer son parcours"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Le compte personnel de formation permet de financer l’accompagnement et les frais de jury. Les demandeurs d’emploi sont généralement exonérés de la participation de 150 euros qui s’impose aux autres titulaires, mais vérifiez votre situation sur moncompteformation.gouv.fr.",
+          "France Travail peut apporter un soutien selon votre projet et votre situation. Parlez-en à votre conseiller.",
+          "La Région finance parfois des parcours de VAE pour les demandeurs d’emploi, selon ses dispositifs.",
+          "Pour un projet de transition professionnelle, Transitions Pro peut accorder un forfait de 2 000 euros, selon ses priorités."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "La VAE dans un projet de reconversion"
+      },
+      {
+        "type": "p",
+        "text": "La reconversion suppose de choisir une certification qui correspond à l’expérience déjà acquise, parfois dans un autre domaine. La VAE fonctionne si vos activités passées correspondent aux compétences du nouveau métier. Si ce n’est pas le cas, d’autres voies existent : formation, alternance, validation partielle suivie d’un complément."
+      },
+      {
+        "type": "h2",
+        "text": "Les démarches concrètes"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Faites le point sur votre expérience avec un conseiller en évolution professionnelle, gratuit.",
+          "Identifiez les certifications correspondantes sur la plateforme France VAE.",
+          "Contactez le certificateur pour vérifier la recevabilité.",
+          "Choisissez un accompagnateur et demandez les financements.",
+          "Informez votre conseiller France Travail de votre démarche."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Les atouts pour la recherche d’emploi"
+      },
+      {
+        "type": "p",
+        "text": "Un diplôme obtenu par VAE a la même valeur qu’un diplôme obtenu par une autre voie. Il rassure les employeurs et peut ouvrir l’accès à des postes ou à des concours qui exigent un niveau de qualification."
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Chômage ou reconversion ne sont pas des obstacles à la VAE. Au contraire, c’est souvent le bon moment pour valoriser son expérience. Renseignez-vous sur les financements disponibles et appuyez-vous sur un conseiller pour construire un projet réaliste."
+      }
+    ]
   }
 ];
