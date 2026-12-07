@@ -161,6 +161,14 @@ export const generatedImages = {
     "hash": "1gh58t",
     "generatedAt": "2026-10-21"
   },
+  "le-club-vae-quand-la-validation-devient-une-aventure-collective": {
+    "file": "/images/articles/le-club-vae-quand-la-validation-devient-une-aventure-collective.svg",
+    "motif": "diploma",
+    "secondary": "people",
+    "theme": "soleil",
+    "hash": "1qhbfq6",
+    "generatedAt": "2026-12-07"
+  },
   "le-cpf-pour-financer-la-vae-ce-qu-il-faut-savoir": {
     "file": "/images/articles/le-cpf-pour-financer-la-vae-ce-qu-il-faut-savoir.svg",
     "motif": "card",

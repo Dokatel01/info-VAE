@@ -23,5 +23,6 @@ export const autoPhotoAlt = {
   "faut-il-etre-bon-en-redaction-pour-reussir-sa-vae": "Sur le thème : Faut-il être bon en rédaction pour réussir sa VAE",
   "vae-partielle-que-faire-apres-une-validation-incomplete": "Sur le thème : VAE partielle : que faire après une validation incomplète",
   "refaire-une-vae-apres-un-refus-de-validation-echec-ou-rebond": "Sur le thème : Refaire une VAE après un refus de validation : échec ou rebond",
-  "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion": "Sur le thème : Peut-on faire une VAE en étant au chômage ou en reconversion"
+  "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion": "Sur le thème : Peut-on faire une VAE en étant au chômage ou en reconversion",
+  "le-club-vae-quand-la-validation-devient-une-aventure-collective": "Sur le thème : Le Club VAE : quand la validation devient une aventure collective"
 };

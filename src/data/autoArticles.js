@@ -2368,5 +2368,97 @@ export const autoArticles = [
         "text": "Chômage ou reconversion ne sont pas des obstacles à la VAE. Au contraire, c’est souvent le bon moment pour valoriser son expérience. Renseignez-vous sur les financements disponibles et appuyez-vous sur un conseiller pour construire un projet réaliste."
       }
     ]
+  },
+  {
+    "slug": "le-club-vae-quand-la-validation-devient-une-aventure-collective",
+    "title": "Le Club VAE : quand la validation devient une aventure collective",
+    "categories": [
+      "VAE général"
+    ],
+    "excerpt": "La validation des acquis de l’expérience (VAE) est souvent vécue comme un parcours solitaire. Pourtant, beaucoup de candidats avancent mieux quand ils partagent leur démarche avec d’autres. Cet article explique pourquoi une dynamique collective aide à tenir dans la durée et comment la trouver.",
+    "summary": "La validation des acquis de l’expérience (VAE) est souvent vécue comme un parcours solitaire. Pourtant, beaucoup de candidats avancent mieux quand ils partagent leur démarche avec d’autres. Cet article explique pourquoi une dynamique collective aide à tenir dans la durée et comment la trouver.",
+    "updatedAt": "2026-12-08",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 44,
+      "docId": "10Oyp_J5QMYiOhOzaEg6LrF5aMTgZWEQQ",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "La validation des acquis de l’expérience (VAE) est souvent vécue comme un parcours solitaire. Pourtant, beaucoup de candidats avancent mieux quand ils partagent leur démarche avec d’autres. Cet article explique pourquoi une dynamique collective aide à tenir dans la durée et comment la trouver."
+      },
+      {
+        "type": "h2",
+        "text": "Un parcours long, parfois isolant"
+      },
+      {
+        "type": "p",
+        "text": "Selon France VAE, le parcours dure souvent entre six et huit mois. Pendant cette période, le candidat rédige, doute, recommence et se prépare à l’oral, souvent en plus de son travail. Des chiffres cités par Via Compétences indiquent qu’environ 30 % des candidats abandonnent entre la recevabilité et la certification. Le manque de soutien et la lassitude font partie des explications possibles."
+      },
+      {
+        "type": "h2",
+        "text": "Ce que le collectif apporte"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Le soutien moral : savoir que d’autres traversent les mêmes difficultés rassure.",
+          "Les échanges de méthode : comment structurer une situation de travail, comment préparer l’oral.",
+          "La motivation : se fixer des rendez-vous réguliers aide à ne pas décrocher.",
+          "Les retours croisés : la relecture par d’autres candidats permet de repérer des passages flous."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Les formes que peut prendre le collectif"
+      },
+      {
+        "type": "p",
+        "text": "Certains accompagnateurs organisent des ateliers collectifs ou des groupes de candidats. Des associations professionnelles, des réseaux de pairs ou des structures de formation proposent aussi des temps d’échange. Des collectifs de candidats peuvent se former sur des plateformes en ligne ou autour d’un même diplôme. Ces initiatives sont variées et ne sont pas toutes encadrées de la même manière : renseignez-vous sur leur fonctionnement, leur coût et leur sérieux avant de vous engager."
+      },
+      {
+        "type": "p",
+        "text": "France VAE a par ailleurs ouvert en septembre 2025 un espace dédié aux démarches collectives, destiné aux structures qui portent des projets de VAE pour plusieurs personnes à la fois, d’après les informations officielles consultées. Vérifiez sur le site vae.gouv.fr les conditions d’accès."
+      },
+      {
+        "type": "h2",
+        "text": "Les points de vigilance"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Le dossier reste personnel : chaque candidat doit décrire sa propre expérience, sans copier celle des autres.",
+          "Les échanges collectifs ne remplacent pas l’avis du certificateur ni l’accompagnement individuel.",
+          "Respectez la confidentialité des informations professionnelles de vos employeurs.",
+          "Méfiez-vous des promesses de réussite garantie : seul le jury décide."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Comment trouver un groupe"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Demandez à votre accompagnateur s’il organise des temps collectifs.",
+          "Interrogez le certificateur ou l’organisme de formation qui prépare au diplôme visé.",
+          "Renseignez-vous auprès des associations de votre secteur professionnel.",
+          "Parlez de votre démarche à des collègues ayant déjà obtenu un diplôme par VAE."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "La VAE reste une démarche individuelle, mais elle gagne à être partagée. Un groupe de pairs apporte du soutien, des idées et de la régularité. Cherchez-en un dès le début : il peut faire la différence entre un parcours abandonné et un diplôme obtenu."
+      }
+    ]
   }
 ];

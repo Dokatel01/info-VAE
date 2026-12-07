@@ -66,5 +66,8 @@ export const autoLinkTargets = {
   ],
   "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion": [
     "Peut-on faire une VAE en étant au chômage ou en reconversion"
+  ],
+  "le-club-vae-quand-la-validation-devient-une-aventure-collective": [
+    "Le Club VAE : quand la validation devient une aventure collective"
   ]
 };
