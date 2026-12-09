@@ -69,5 +69,8 @@ export const autoLinkTargets = {
   ],
   "le-club-vae-quand-la-validation-devient-une-aventure-collective": [
     "Le Club VAE : quand la validation devient une aventure collective"
+  ],
+  "les-acteurs-de-la-vae": [
+    "Les acteurs de la VAE"
   ]
 };

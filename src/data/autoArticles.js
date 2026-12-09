@@ -2460,5 +2460,114 @@ export const autoArticles = [
         "text": "La VAE reste une démarche individuelle, mais elle gagne à être partagée. Un groupe de pairs apporte du soutien, des idées et de la régularité. Cherchez-en un dès le début : il peut faire la différence entre un parcours abandonné et un diplôme obtenu."
       }
     ]
+  },
+  {
+    "slug": "les-acteurs-de-la-vae",
+    "title": "Les acteurs de la VAE",
+    "categories": [
+      "VAE général"
+    ],
+    "excerpt": "Une validation des acquis de l’expérience (VAE) fait intervenir plusieurs interlocuteurs, aux rôles bien distincts. Pour les identifier et savoir à qui s’adresser à chaque étape, voici un tour d’horizon des principaux acteurs.",
+    "summary": "Une validation des acquis de l’expérience (VAE) fait intervenir plusieurs interlocuteurs, aux rôles bien distincts. Pour les identifier et savoir à qui s’adresser à chaque étape, voici un tour d’horizon des principaux acteurs.",
+    "updatedAt": "2026-12-09",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 45,
+      "docId": "1XQyFsJYZK1eAJB0mUIIAAwbcAUyFyiu5",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Une validation des acquis de l’expérience (VAE) fait intervenir plusieurs interlocuteurs, aux rôles bien distincts. Pour les identifier et savoir à qui s’adresser à chaque étape, voici un tour d’horizon des principaux acteurs."
+      },
+      {
+        "type": "h2",
+        "text": "Le candidat"
+      },
+      {
+        "type": "p",
+        "text": "C’est vous. Vous choisissez la certification, constituez les dossiers, réunissez les justificatifs et vous présentez devant le jury. Selon Service-Public.gouv.fr, toute personne justifiant d’une expérience en lien direct avec la certification visée peut candidater."
+      },
+      {
+        "type": "h2",
+        "text": "Le certificateur"
+      },
+      {
+        "type": "p",
+        "text": "Il s’agit de l’organisme qui délivre le diplôme, le titre ou le certificat : ministère, université, école, organisme professionnel. Il examine la recevabilité de votre demande, organise l’évaluation et délivre la certification en cas de validation. Il dispose de deux mois pour répondre à la demande de recevabilité, selon France VAE."
+      },
+      {
+        "type": "h2",
+        "text": "Le jury"
+      },
+      {
+        "type": "p",
+        "text": "Composé de professionnels et d’enseignants, selon France Travail, il évalue votre dossier et mène l’entretien. Il décide d’une validation totale, partielle ou d’un refus. Il doit se réunir dans les trois mois suivant l’envoi du dossier de validation et communiquer sa décision dans les quinze jours après la délibération."
+      },
+      {
+        "type": "h2",
+        "text": "L’accompagnateur"
+      },
+      {
+        "type": "p",
+        "text": "Facultatif, il vous aide à choisir la certification, à rédiger les dossiers et à préparer l’oral. Il joue aussi un rôle de soutien. Son coût se situe généralement entre 1 500 et 3 000 euros pour un parcours de six à douze mois, selon les informations officielles consultées. Il peut être financé par le compte personnel de formation."
+      },
+      {
+        "type": "h2",
+        "text": "Les conseillers en évolution professionnelle et les points relais conseil"
+      },
+      {
+        "type": "p",
+        "text": "Ils vous renseignent gratuitement sur la VAE, vous aident à clarifier votre projet et vous orientent vers la certification adaptée. Ils interviennent avant le lancement de la démarche."
+      },
+      {
+        "type": "h2",
+        "text": "France VAE"
+      },
+      {
+        "type": "p",
+        "text": "La plateforme nationale centralise l’information, la recherche de certifications et le dépôt des demandes. Elle recense environ 1 400 certifications accessibles par la VAE."
+      },
+      {
+        "type": "h2",
+        "text": "Les financeurs"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "La Caisse des dépôts, qui gère le compte personnel de formation.",
+          "L’employeur, qui peut financer le parcours et accorder un congé de VAE.",
+          "L’opérateur de compétences (OPCO), qui finance certaines démarches pour les entreprises.",
+          "Transitions Pro, pour les projets de transition professionnelle.",
+          "France Travail et les Régions, pour les demandeurs d’emploi."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Qui contacter et quand ?"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Avant de commencer : conseiller en évolution professionnelle ou point relais conseil.",
+          "Pour vérifier l’éligibilité : certificateur.",
+          "Pour construire les dossiers : accompagnateur.",
+          "Pour le financement : organisme financeur.",
+          "Après l’entretien : certificateur pour le compte rendu et la suite."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Connaître les acteurs de la VAE évite de perdre du temps et facilite chaque étape. Gardez les coordonnées de chacun et n’hésitez pas à les solliciter."
+      }
+    ]
   }
 ];

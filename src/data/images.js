@@ -209,6 +209,14 @@ export const generatedImages = {
     "hash": "zcey32",
     "generatedAt": "2026-10-21"
   },
+  "les-acteurs-de-la-vae": {
+    "file": "/images/articles/les-acteurs-de-la-vae.svg",
+    "motif": "diploma",
+    "secondary": "people",
+    "theme": "soleil",
+    "hash": "xf3jf",
+    "generatedAt": "2026-12-09"
+  },
   "les-etapes-de-la-vae-et-leur-duree": {
     "file": "/images/articles/les-etapes-de-la-vae-et-leur-duree.svg",
     "motif": "steps",
