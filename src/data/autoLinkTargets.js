@@ -72,5 +72,8 @@ export const autoLinkTargets = {
   ],
   "les-acteurs-de-la-vae": [
     "Les acteurs de la VAE"
+  ],
+  "mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon": [
+    "Mettre sa VAE en pause : un recul temporaire, pas un abandon"
   ]
 };

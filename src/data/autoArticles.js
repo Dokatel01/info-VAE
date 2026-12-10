@@ -2569,5 +2569,105 @@ export const autoArticles = [
         "text": "Connaître les acteurs de la VAE évite de perdre du temps et facilite chaque étape. Gardez les coordonnées de chacun et n’hésitez pas à les solliciter."
       }
     ]
+  },
+  {
+    "slug": "mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon",
+    "title": "Mettre sa VAE en pause : un recul temporaire, pas un abandon",
+    "categories": [
+      "Etapes VAE"
+    ],
+    "excerpt": "Maladie, déménagement, surcharge de travail, naissance : la vie peut interrompre un parcours de validation des acquis de l’expérience (VAE). Mettre le dossier de côté n’est pas toujours un abandon. Encore faut-il connaître les délais et les règles pour ne pas tout perdre.",
+    "summary": "Maladie, déménagement, surcharge de travail, naissance : la vie peut interrompre un parcours de validation des acquis de l’expérience (VAE). Mettre le dossier de côté n’est pas toujours un abandon. Encore faut-il connaître les délais et les règles pour ne pas tout perdre.",
+    "updatedAt": "2026-12-10",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 46,
+      "docId": "1FP4Az7Yq73J3Drut0sni6VfnsjgSRuEW",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Maladie, déménagement, surcharge de travail, naissance : la vie peut interrompre un parcours de validation des acquis de l’expérience (VAE). Mettre le dossier de côté n’est pas toujours un abandon. Encore faut-il connaître les délais et les règles pour ne pas tout perdre."
+      },
+      {
+        "type": "h2",
+        "text": "Pourquoi on met parfois sa VAE en pause"
+      },
+      {
+        "type": "p",
+        "text": "Un parcours dure souvent entre six et huit mois, selon France VAE, et se mène en plus d’une activité. Des chiffres cités par Via Compétences indiquent qu’environ 30 % des candidats abandonnent entre la recevabilité et la certification. Une pause bien gérée peut éviter d’arriver à l’abandon définitif."
+      },
+      {
+        "type": "h2",
+        "text": "Les délais à surveiller"
+      },
+      {
+        "type": "p",
+        "text": "Les règles varient selon le certificateur. Plusieurs éléments sont à vérifier avant de suspendre :"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "la durée de validité de l’avis de recevabilité, qui peut être limitée ;",
+          "la date limite de dépôt du dossier de validation ;",
+          "les conditions de l’accompagnement, notamment la durée du contrat signé avec l’accompagnateur et ses éventuels frais en cas d’interruption ;",
+          "les conditions de financement, en particulier lorsqu’un employeur, un opérateur de compétences ou le compte personnel de formation a pris en charge le parcours."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Ne supposez pas que vous pourrez reprendre à tout moment : demandez les dates précises par écrit."
+      },
+      {
+        "type": "h2",
+        "text": "Comment faire une pause proprement"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Prévenez le certificateur et l’accompagnateur, en expliquant la raison et la durée prévue.",
+          "Faites confirmer par écrit les délais de validité de votre recevabilité.",
+          "Sauvegardez le dossier en cours et rangez les justificatifs.",
+          "Notez où vous en êtes : parties terminées, parties à reprendre, questions en suspens.",
+          "Fixez une date de reprise dans votre agenda."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Et le congé de VAE ?"
+      },
+      {
+        "type": "p",
+        "text": "Si vous êtes salarié et que vous avez demandé un congé de VAE, vérifiez avec votre employeur ce qu’il advient des heures non utilisées. Le congé est limité à 48 heures par session d’évaluation, sauf dispositions plus favorables."
+      },
+      {
+        "type": "h2",
+        "text": "Reprendre après la pause"
+      },
+      {
+        "type": "p",
+        "text": "À la reprise, relisez l’ensemble du dossier pour retrouver le fil. Reprenez contact avec votre accompagnateur et refixez un calendrier réaliste. Si la recevabilité est périmée, vous devrez peut-être redéposer une demande, sachant qu’une seule demande est possible par certification et par année civile."
+      },
+      {
+        "type": "h2",
+        "text": "Quand la pause devient un abandon"
+      },
+      {
+        "type": "p",
+        "text": "Si la pause dure plus longtemps que prévu, faites le point : le projet est-il toujours d’actualité ? Un conseiller en évolution professionnelle peut vous aider à décider de reprendre, de modifier la certification visée ou de renoncer sereinement."
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Une pause peut être une décision raisonnable si elle est encadrée. Informez les interlocuteurs concernés, vérifiez les délais et préparez la reprise : vous éviterez ainsi de perdre le fruit de votre travail."
+      }
+    ]
   }
 ];

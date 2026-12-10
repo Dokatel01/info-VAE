@@ -233,6 +233,14 @@ export const generatedImages = {
     "hash": "1irffr8",
     "generatedAt": "2026-11-30"
   },
+  "mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon": {
+    "file": "/images/articles/mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon.svg",
+    "motif": "steps",
+    "secondary": "time",
+    "theme": "lagon",
+    "hash": "ox1q5a",
+    "generatedAt": "2026-12-10"
+  },
   "obtenir-le-diplome-d-etat-d-auxiliaire-de-puericulture-par-la-vae-qui-peut-en-faire-la-demande": {
     "file": "/images/articles/obtenir-le-diplome-d-etat-d-auxiliaire-de-puericulture-par-la-vae-qui-peut-en-faire-la-demande.svg",
     "motif": "child",
