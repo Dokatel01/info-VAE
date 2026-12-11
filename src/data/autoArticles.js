@@ -2669,5 +2669,106 @@ export const autoArticles = [
         "text": "Une pause peut être une décision raisonnable si elle est encadrée. Informez les interlocuteurs concernés, vérifiez les délais et préparez la reprise : vous éviterez ainsi de perdre le fruit de votre travail."
       }
     ]
+  },
+  {
+    "slug": "comment-valoriser-une-experience-benevole-dans-une-vae",
+    "title": "Comment valoriser une expérience bénévole dans une VAE ?",
+    "categories": [
+      "Etapes VAE"
+    ],
+    "excerpt": "Le bénévolat développe de vraies compétences : animation, gestion de projet, accueil, comptabilité, encadrement. La validation des acquis de l’expérience (VAE) permet de les faire reconnaître, sous conditions. Voici comment présenter une expérience bénévole pour qu’elle pèse dans votre dossier.",
+    "summary": "Le bénévolat développe de vraies compétences : animation, gestion de projet, accueil, comptabilité, encadrement. La validation des acquis de l’expérience (VAE) permet de les faire reconnaître, sous conditions. Voici comment présenter une expérience bénévole pour qu’elle pèse dans votre dossier.",
+    "updatedAt": "2026-12-11",
+    "author": "La Rédaction de Info-VAE",
+    "image": "/images/article-default.jpg",
+    "imageAlt": "",
+    "provisional": false,
+    "source": {
+      "sheetRow": 47,
+      "docId": "1AGg0xdT7g6bYWn_4BAEJAZPdHXVUb5Sk",
+      "sheetStatus": "à intégrer"
+    },
+    "content": [
+      {
+        "type": "p",
+        "text": "Le bénévolat développe de vraies compétences : animation, gestion de projet, accueil, comptabilité, encadrement. La validation des acquis de l’expérience (VAE) permet de les faire reconnaître, sous conditions. Voici comment présenter une expérience bénévole pour qu’elle pèse dans votre dossier."
+      },
+      {
+        "type": "h2",
+        "text": "Ce que dit la règle"
+      },
+      {
+        "type": "p",
+        "text": "Selon Service-Public.gouv.fr, l’expérience prise en compte peut être professionnelle ou non : activité salariée, non salariée, bénévole, mandat syndical ou électif. Elle doit toutefois être en lien direct avec le contenu de la certification visée. Depuis la loi du 21 décembre 2022, aucune durée minimale d’expérience n’est exigée au dépôt de la demande, mais le certificateur apprécie si votre expérience est suffisante."
+      },
+      {
+        "type": "h2",
+        "text": "Choisir la bonne certification"
+      },
+      {
+        "type": "p",
+        "text": "Le bénévolat n’est utile que s’il correspond aux activités décrites dans le référentiel. Comparez vos missions avec les fiches du Répertoire national des certifications professionnelles. Un trésorier d’association peut viser un diplôme de comptabilité, un animateur bénévole un diplôme d’animation. Le choix doit rester cohérent avec vos activités réelles."
+      },
+      {
+        "type": "h2",
+        "text": "Prouver son bénévolat"
+      },
+      {
+        "type": "p",
+        "text": "Les justificatifs sont essentiels, car le bénévolat laisse moins de traces administratives que l’emploi. Rassemblez :"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "une attestation de l’association précisant vos fonctions, les dates et le volume horaire ;",
+          "des documents produits : comptes rendus, plannings, bilans, supports de communication ;",
+          "des témoignages du président ou des responsables ;",
+          "le cas échéant, le contrat d’engagement de service civique ou de volontariat."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Décrire ses missions comme des activités professionnelles"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Indiquez le contexte : taille de la structure, public, ressources.",
+          "Précisez votre rôle : responsabilités, niveau d’autonomie.",
+          "Décrivez les actions : ce que vous avez fait, comment, avec quels outils.",
+          "Mentionnez les résultats : événements organisés, fonds collectés, personnes accompagnées.",
+          "Reliez chaque activité aux compétences du référentiel."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Les erreurs à éviter"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Gonfler son rôle : le jury vérifie en entretien.",
+          "Rester dans des généralités du type « j’ai aidé l’association ».",
+          "Choisir un diplôme éloigné de ses missions.",
+          "Oublier d’indiquer la régularité et la durée de l’engagement."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Combiner avec d’autres expériences"
+      },
+      {
+        "type": "p",
+        "text": "Le bénévolat peut compléter une expérience salariée ou indépendante lorsque la durée professionnelle est courte ou ne couvre pas toutes les compétences. Le dossier gagne en solidité quand les deux se complètent."
+      },
+      {
+        "type": "h2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "p",
+        "text": "Une expérience bénévole bien documentée et reliée au référentiel peut fonder une VAE. Documentez-la comme un emploi, décrivez des actions concrètes et choisissez une certification en rapport direct avec vos missions."
+      }
+    ]
   }
 ];

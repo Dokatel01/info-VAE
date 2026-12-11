@@ -75,5 +75,8 @@ export const autoLinkTargets = {
   ],
   "mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon": [
     "Mettre sa VAE en pause : un recul temporaire, pas un abandon"
+  ],
+  "comment-valoriser-une-experience-benevole-dans-une-vae": [
+    "Comment valoriser une expérience bénévole dans une VAE"
   ]
 };

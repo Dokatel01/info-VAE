@@ -26,5 +26,6 @@ export const autoPhotoAlt = {
   "peut-on-faire-une-vae-en-etant-au-chomage-ou-en-reconversion": "Sur le thème : Peut-on faire une VAE en étant au chômage ou en reconversion",
   "le-club-vae-quand-la-validation-devient-une-aventure-collective": "Sur le thème : Le Club VAE : quand la validation devient une aventure collective",
   "les-acteurs-de-la-vae": "Sur le thème : Les acteurs de la VAE",
-  "mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon": "Sur le thème : Mettre sa VAE en pause : un recul temporaire, pas un abandon"
+  "mettre-sa-vae-en-pause-un-recul-temporaire-pas-un-abandon": "Sur le thème : Mettre sa VAE en pause : un recul temporaire, pas un abandon",
+  "comment-valoriser-une-experience-benevole-dans-une-vae": "Sur le thème : Comment valoriser une expérience bénévole dans une VAE"
 };

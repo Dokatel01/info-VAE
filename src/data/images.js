@@ -65,6 +65,14 @@ export const generatedImages = {
     "hash": "4r6753",
     "generatedAt": "2026-11-05"
   },
+  "comment-valoriser-une-experience-benevole-dans-une-vae": {
+    "file": "/images/articles/comment-valoriser-une-experience-benevole-dans-une-vae.svg",
+    "motif": "steps",
+    "secondary": "people",
+    "theme": "soleil",
+    "hash": "w36dko",
+    "generatedAt": "2026-12-11"
+  },
   "est-ce-que-pole-emploi-finance-la-vae-ce-qu-il-faut-savoir": {
     "file": "/images/articles/est-ce-que-pole-emploi-finance-la-vae-ce-qu-il-faut-savoir.svg",
     "motif": "card",
